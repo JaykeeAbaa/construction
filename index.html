@@ -1,0 +1,710 @@
+<html lang="en" class="scroll-smooth"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Konta Construct — Quality Construction, Lasting Impressions</title>
+    <meta name="description" content="A modern construction company website showcasing services, projects, and contact details.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+  </head>
+  <body class="font-sans antialiased text-slate-900" style="font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, Apple Color Emoji, Segoe UI Emoji;">
+    <!-- Top Bar -->
+    <div class="bg-slate-900 text-slate-100 text-sm">
+      <div class="max-w-7xl mx-auto px-6 py-2 flex items-center justify-between">
+        <div class="hidden md:flex items-center gap-6">
+          <div class="flex items-center gap-2">
+            <i data-lucide="map-pin" class="w-4 h-4 text-orange-500"></i>
+            <span>501 Main St, Suite 300</span>
+          </div>
+          <div class="hidden lg:flex items-center gap-2">
+            <i data-lucide="clock-4" class="w-4 h-4 text-orange-500"></i>
+            <span>Mon–Fri: 8:00–18:00</span>
+          </div>
+        </div>
+        <div class="flex items-center gap-6">
+          <a href="tel:+18005551234" class="flex items-center gap-2 hover:text-orange-400 transition">
+            <i data-lucide="phone" class="w-4 h-4 text-orange-500"></i>
+            <span>+1 (800) 555‑1234</span>
+          </a>
+          <a href="mailto:hello@kontaconstruct.com" class="hidden sm:flex items-center gap-2 hover:text-orange-400 transition">
+            <i data-lucide="mail" class="w-4 h-4 text-orange-500"></i>
+            <span>hello@kontaconstruct.com</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Header / Navigation -->
+    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-slate-200">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="flex items-center justify-between py-4">
+          <a href="#" class="flex items-center gap-3">
+            <div class="w-9 h-9 rounded-md bg-orange-500 flex items-center justify-center shadow-sm">
+              <i data-lucide="hard-hat" class="w-5 h-5 text-white"></i>
+            </div>
+            <div class="leading-none">
+              <div class="text-base font-semibold tracking-tight">Konta Construct</div>
+              <div class="text-[11px] text-slate-500">Build the future</div>
+            </div>
+          </a>
+
+          <nav class="hidden md:flex items-center gap-8">
+            <a href="#home" class="text-sm text-slate-700 hover:text-slate-900">Home</a>
+            <a href="#services" class="text-sm text-slate-700 hover:text-slate-900">Services</a>
+            <a href="#projects" class="text-sm text-slate-700 hover:text-slate-900">Projects</a>
+            <a href="#about" class="text-sm text-slate-700 hover:text-slate-900">About</a>
+            <a href="#team" class="text-sm text-slate-700 hover:text-slate-900">Team</a>
+            <a href="#contact" class="text-sm text-slate-700 hover:text-slate-900">Contact</a>
+          </nav>
+
+          <div class="hidden md:flex items-center gap-3">
+            <a href="#contact" class="px-4 py-2 text-sm rounded-md border border-slate-300 text-slate-700 hover:bg-slate-50">Request Quote</a>
+            <a href="tel:+18005551234" class="inline-flex items-center gap-2 px-4 py-2 text-sm rounded-md bg-orange-500 text-white hover:bg-orange-600 transition">
+              <i data-lucide="phone-call" class="w-4 h-4"></i>
+              Call Us
+            </a>
+          </div>
+
+          <button id="menuBtn" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-md border border-slate-300 hover:bg-slate-50">
+            <i data-lucide="menu" class="w-5 h-5"></i>
+          </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="md:hidden hidden pb-4">
+          <div class="grid gap-2">
+            <a href="#home" class="px-3 py-2 rounded-md hover:bg-slate-50 text-slate-700">Home</a>
+            <a href="#services" class="px-3 py-2 rounded-md hover:bg-slate-50 text-slate-700">Services</a>
+            <a href="#projects" class="px-3 py-2 rounded-md hover:bg-slate-50 text-slate-700">Projects</a>
+            <a href="#about" class="px-3 py-2 rounded-md hover:bg-slate-50 text-slate-700">About</a>
+            <a href="#team" class="px-3 py-2 rounded-md hover:bg-slate-50 text-slate-700">Team</a>
+            <a href="#contact" class="px-3 py-2 rounded-md hover:bg-slate-50 text-slate-700">Contact</a>
+            <a href="#contact" class="mt-2 inline-flex items-center gap-2 px-4 py-2 text-sm rounded-md bg-orange-500 text-white hover:bg-orange-600 transition w-max">
+              <i data-lucide="message-square" class="w-4 h-4"></i>
+              Get a Quote
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section id="home" class="relative">
+      <div class="absolute inset-0">
+        <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?q=80&amp;w=1600&amp;auto=format&amp;fit=crop" alt="Construction worker on site" class="w-full h-full object-cover">
+        <div class="absolute inset-0 bg-slate-900/70"></div>
+        <div class="absolute inset-x-0 top-0 h-2 bg-gradient-to-r from-orange-500 via-orange-400 to-orange-600"></div>
+      </div>
+      <div class="relative max-w-7xl mx-auto px-6 pt-24 pb-20">
+        <div class="grid lg:grid-cols-2 items-center gap-12">
+          <div class="text-white">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 backdrop-blur border border-white/20 text-xs">
+              <i data-lucide="shield-check" class="w-4 h-4 text-orange-300"></i>
+              Fully licensed &amp; insured
+            </div>
+            <h1 class="mt-5 text-4xl sm:text-5xl lg:text-6xl font-semibold tracking-tight">
+              Quality Construction, <span class="text-transparent bg-clip-text bg-gradient-to-r from-orange-300 to-orange-500">Lasting Impressions</span>
+            </h1>
+            <p class="mt-5 text-base sm:text-lg text-slate-200 max-w-xl">
+              We deliver end‑to‑end solutions from pre‑construction to handover—on schedule, on budget, and with uncompromising safety.
+            </p>
+            <div class="mt-8 flex items-center gap-3">
+              <a href="#contact" class="inline-flex items-center gap-2 px-5 py-3 rounded-md bg-orange-500 hover:bg-orange-600 text-white transition">
+                <i data-lucide="file-signature" class="w-5 h-5"></i>
+                Get a Quote
+              </a>
+              <a href="#services" class="inline-flex items-center gap-2 px-5 py-3 rounded-md bg-white/10 hover:bg-white/20 text-white border border-white/20">
+                <i data-lucide="layers" class="w-5 h-5"></i>
+                Our Services
+              </a>
+            </div>
+            <div class="mt-8 grid grid-cols-3 gap-6 max-w-md">
+              <div>
+                <div class="text-2xl font-semibold tracking-tight">2k+</div>
+                <div class="text-sm text-slate-300">Completed Jobs</div>
+              </div>
+              <div>
+                <div class="text-2xl font-semibold tracking-tight">15+</div>
+                <div class="text-sm text-slate-300">Years Experience</div>
+              </div>
+              <div>
+                <div class="text-2xl font-semibold tracking-tight">98%</div>
+                <div class="text-sm text-slate-300">On‑time Delivery</div>
+              </div>
+            </div>
+          </div>
+          <div class="hidden lg:block">
+            <div class="relative rounded-xl overflow-hidden ring-1 ring-white/20 shadow-2xl">
+              <img src="https://images.unsplash.com/photo-1605810230434-7631ac76ec81?q=80&amp;w=1600&amp;auto=format&amp;fit=crop" alt="Modern building under construction" class="w-full h-[480px] object-cover">
+              <div class="absolute bottom-4 left-4 right-4 bg-white/90 backdrop-blur rounded-lg p-4 flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                  <div class="w-10 h-10 rounded-md bg-orange-500/10 flex items-center justify-center">
+                    <i data-lucide="hammer" class="w-5 h-5 text-orange-600"></i>
+                  </div>
+                  <div>
+                    <div class="text-sm font-semibold tracking-tight">Downtown Office Tower</div>
+                    <div class="text-xs text-slate-500">Phase 2 — Structural</div>
+                  </div>
+                </div>
+                <div class="text-right">
+                  <div class="text-sm font-medium text-slate-700">On Schedule</div>
+                  <div class="text-xs text-slate-500">ETA: Q4</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="flex items-end justify-between mb-10">
+          <div>
+            <p class="text-xs uppercase tracking-wide text-orange-600 font-medium">Our Services</p>
+            <h2 class="mt-2 text-3xl sm:text-4xl font-semibold tracking-tight">The Best Service For You</h2>
+            <p class="mt-3 text-slate-600 max-w-2xl">From pre‑construction planning to turnkey delivery, we support projects of every size with a safety‑first mindset.</p>
+          </div>
+          <a href="#contact" class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-md border border-slate-200 text-slate-700 hover:bg-slate-50">
+            <i data-lucide="calendar-check" class="w-4 h-4 text-orange-600"></i>
+            Book a Consultation
+          </a>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Card 1 -->
+          <div class="group rounded-xl border border-slate-200 overflow-hidden hover:shadow-lg transition">
+            <div class="p-6">
+              <div class="w-10 h-10 rounded-md bg-orange-500/10 flex items-center justify-center">
+                <i data-lucide="ruler" class="w-5 h-5 text-orange-600"></i>
+              </div>
+              <h3 class="mt-4 text-lg font-semibold tracking-tight">General Construction</h3>
+              <p class="mt-2 text-sm text-slate-600">Ground‑up builds, renovations, and expansions with rigorous quality control.</p>
+              <a href="#contact" class="mt-4 inline-flex items-center gap-2 text-sm text-orange-600 hover:text-orange-700">
+                Learn more
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </a>
+            </div>
+            <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?q=80&amp;w=1200&amp;auto=format&amp;fit=crop" alt="General construction site" class="w-full h-36 object-cover">
+          </div>
+          <!-- Card 2 -->
+          <div class="group rounded-xl border border-slate-200 overflow-hidden hover:shadow-lg transition">
+            <div class="p-6">
+              <div class="w-10 h-10 rounded-md bg-orange-500/10 flex items-center justify-center">
+                <i data-lucide="drafting-compass" class="w-5 h-5 text-orange-600"></i>
+              </div>
+              <h3 class="mt-4 text-lg font-semibold tracking-tight">Architecture &amp; Building</h3>
+              <p class="mt-2 text-sm text-slate-600">Integrated design‑build delivery that accelerates schedules and reduces risk.</p>
+              <a href="#contact" class="mt-4 inline-flex items-center gap-2 text-sm text-orange-600 hover:text-orange-700">
+                Learn more
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </a>
+            </div>
+            <img src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?q=80&amp;w=1200&amp;auto=format&amp;fit=crop" alt="Architecture and planning" class="w-full h-36 object-cover">
+          </div>
+          <!-- Card 3 -->
+          <div class="group rounded-xl border border-slate-200 overflow-hidden hover:shadow-lg transition">
+            <div class="p-6">
+              <div class="w-10 h-10 rounded-md bg-orange-500/10 flex items-center justify-center">
+                <i data-lucide="cable" class="w-5 h-5 text-orange-600"></i>
+              </div>
+              <h3 class="mt-4 text-lg font-semibold tracking-tight">MEP &amp; Smart Systems</h3>
+              <p class="mt-2 text-sm text-slate-600">Mechanical, electrical, plumbing, and IoT systems for efficient operations.</p>
+              <a href="#contact" class="mt-4 inline-flex items-center gap-2 text-sm text-orange-600 hover:text-orange-700">
+                Learn more
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </a>
+            </div>
+            <img src="https://images.unsplash.com/photo-1558002038-1055907df827?q=80&amp;w=1200&amp;auto=format&amp;fit=crop" alt="MEP installation" class="w-full h-36 object-cover">
+          </div>
+          <!-- Card 4 -->
+          <div class="group rounded-xl border border-slate-200 overflow-hidden hover:shadow-lg transition">
+            <div class="p-6">
+              <div class="w-10 h-10 rounded-md bg-orange-500/10 flex items-center justify-center">
+                <i data-lucide="factory" class="w-5 h-5 text-orange-600"></i>
+              </div>
+              <h3 class="mt-4 text-lg font-semibold tracking-tight">Industrial &amp; Civil</h3>
+              <p class="mt-2 text-sm text-slate-600">Infrastructure, warehouses, and plants built for scale and longevity.</p>
+              <a href="#contact" class="mt-4 inline-flex items-center gap-2 text-sm text-orange-600 hover:text-orange-700">
+                Learn more
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </a>
+            </div>
+            <img src="https://images.unsplash.com/photo-1621619856624-42fd193a0661?w=1080&amp;q=80" alt="Industrial construction" class="w-full h-36 object-cover">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About / Metrics -->
+    <section id="about" class="py-20 bg-slate-50">
+      <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
+        <div class="grid grid-cols-2 gap-4">
+          <img src="https://images.unsplash.com/photo-1483721310020-03333e577078?q=80&amp;w=1200&amp;auto=format&amp;fit=crop" alt="Team at work" class="rounded-lg h-56 sm:h-64 object-cover">
+          <img src="https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?q=80&amp;w=1200&amp;auto=format&amp;fit=crop" alt="Crane and building" class="rounded-lg h-56 sm:h-64 object-cover">
+          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&amp;w=1200&amp;auto=format&amp;fit=crop" alt="Site planning" class="rounded-lg h-56 sm:h-64 object-cover">
+          <div class="relative rounded-lg bg-white border border-slate-200 p-6 flex items-center justify-center">
+            <div>
+              <div class="text-5xl font-semibold tracking-tight text-orange-600">25+</div>
+              <div class="text-sm text-slate-600">Years Building</div>
+            </div>
+          </div>
+        </div>
+        <div>
+          <p class="text-xs uppercase tracking-wide text-orange-600 font-medium">About Us</p>
+          <h2 class="mt-2 text-3xl sm:text-4xl font-semibold tracking-tight">We Always Think On Your Dream</h2>
+          <p class="mt-4 text-slate-600">
+            Our multidisciplinary crews, vetted supplier network, and data‑driven project controls ensure predictable outcomes across commercial, residential, and industrial sectors.
+          </p>
+          <div class="mt-6 grid sm:grid-cols-2 gap-4">
+            <div class="flex items-start gap-3">
+              <div class="w-10 h-10 rounded-md bg-orange-500/10 flex items-center justify-center">
+                <i data-lucide="globe-2" class="w-5 h-5 text-orange-600"></i>
+              </div>
+              <div>
+                <div class="font-semibold tracking-tight">Worldwide Services</div>
+                <p class="text-sm text-slate-600">Multi‑region delivery with local expertise.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <div class="w-10 h-10 rounded-md bg-orange-500/10 flex items-center justify-center">
+                <i data-lucide="award" class="w-5 h-5 text-orange-600"></i>
+              </div>
+              <div>
+                <div class="font-semibold tracking-tight">Award‑Winning</div>
+                <p class="text-sm text-slate-600">Recognized for safety and sustainability.</p>
+              </div>
+            </div>
+          </div>
+          <div class="mt-8 flex items-center gap-3">
+            <a href="#projects" class="inline-flex items-center gap-2 px-5 py-3 rounded-md border border-slate-300 text-slate-700 hover:bg-white">
+              <i data-lucide="gallery-horizontal-end" class="w-5 h-5 text-orange-600"></i>
+              View Projects
+            </a>
+            <a href="#contact" class="inline-flex items-center gap-2 px-5 py-3 rounded-md bg-orange-500 text-white hover:bg-orange-600">
+              <i data-lucide="handshake" class="w-5 h-5"></i>
+              Partner With Us
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dark Metrics Strip -->
+    <section class="bg-slate-900 text-white">
+      <div class="max-w-7xl mx-auto px-6 py-10 grid grid-cols-2 sm:grid-cols-4 gap-8">
+        <div class="flex items-center gap-3">
+          <i data-lucide="construction" class="w-6 h-6 text-orange-400"></i>
+          <div>
+            <div class="text-2xl font-semibold tracking-tight">2k+</div>
+            <div class="text-xs text-slate-300">Projects</div>
+          </div>
+        </div>
+        <div class="flex items-center gap-3">
+          <i data-lucide="users" class="w-6 h-6 text-orange-400"></i>
+          <div>
+            <div class="text-2xl font-semibold tracking-tight">3k+</div>
+            <div class="text-xs text-slate-300">Happy Clients</div>
+          </div>
+        </div>
+        <div class="flex items-center gap-3">
+          <i data-lucide="trophy" class="w-6 h-6 text-orange-400"></i>
+          <div>
+            <div class="text-2xl font-semibold tracking-tight">19+</div>
+            <div class="text-xs text-slate-300">Awards</div>
+          </div>
+        </div>
+        <div class="flex items-center gap-3">
+          <i data-lucide="shield" class="w-6 h-6 text-orange-400"></i>
+          <div>
+            <div class="text-2xl font-semibold tracking-tight">1k+</div>
+            <div class="text-xs text-slate-300">Safety Trainings</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="flex items-end justify-between mb-10">
+          <div>
+            <p class="text-xs uppercase tracking-wide text-orange-600 font-medium">Projects</p>
+            <h2 class="mt-2 text-3xl sm:text-4xl font-semibold tracking-tight">Building Your Dream Projects</h2>
+            <p class="mt-3 text-slate-600 max-w-2xl">Explore a selection of recent work across commercial, residential, and infrastructure.</p>
+          </div>
+          <a href="#contact" class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-md border border-slate-200 text-slate-700 hover:bg-slate-50">
+            <i data-lucide="send" class="w-4 h-4 text-orange-600"></i>
+            Start a Project
+          </a>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6">
+          <!-- Project 1 -->
+          <article class="group rounded-xl overflow-hidden border border-slate-200 hover:shadow-lg transition">
+            <div class="relative">
+              <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?q=80&amp;w=1400&amp;auto=format&amp;fit=crop" alt="Residential project" class="w-full h-56 object-cover">
+              <span class="absolute top-4 left-4 px-3 py-1 text-xs rounded-full bg-white/90 border border-white text-slate-800">Residential</span>
+            </div>
+            <div class="p-6">
+              <h3 class="text-lg font-semibold tracking-tight group-hover:text-orange-600">Hillside Residences</h3>
+              <p class="mt-2 text-sm text-slate-600">Energy‑efficient townhomes with smart systems.</p>
+              <div class="mt-4 flex items-center justify-between text-sm">
+                <div class="flex items-center gap-2 text-slate-600">
+                  <i data-lucide="map-pin" class="w-4 h-4 text-orange-600"></i>
+                  Denver, CO
+                </div>
+                <a href="#contact" class="inline-flex items-center gap-1 text-orange-600 hover:text-orange-700">
+                  Details <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+          <!-- Project 2 -->
+          <article class="group rounded-xl overflow-hidden border border-slate-200 hover:shadow-lg transition">
+            <div class="relative">
+              <img src="https://images.unsplash.com/photo-1642615835477-d303d7dc9ee9?w=1080&amp;q=80" alt="Commercial project" class="w-full h-56 object-cover">
+              <span class="absolute top-4 left-4 px-3 py-1 text-xs rounded-full bg-white/90 border border-white text-slate-800">Commercial</span>
+            </div>
+            <div class="p-6">
+              <h3 class="text-lg font-semibold tracking-tight group-hover:text-orange-600">Riverview Plaza</h3>
+              <p class="mt-2 text-sm text-slate-600">Mixed‑use complex with Class‑A office and retail.</p>
+              <div class="mt-4 flex items-center justify-between text-sm">
+                <div class="flex items-center gap-2 text-slate-600">
+                  <i data-lucide="map-pin" class="w-4 h-4 text-orange-600"></i>
+                  Austin, TX
+                </div>
+                <a href="#contact" class="inline-flex items-center gap-1 text-orange-600 hover:text-orange-700">
+                  Details <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+          <!-- Project 3 -->
+          <article class="group rounded-xl overflow-hidden border border-slate-200 hover:shadow-lg transition">
+            <div class="relative">
+              <img src="https://images.unsplash.com/photo-1635151227785-429f420c6b9d?w=1080&amp;q=80" alt="Industrial project" class="w-full h-56 object-cover">
+              <span class="absolute top-4 left-4 px-3 py-1 text-xs rounded-full bg-white/90 border border-white text-slate-800">Industrial</span>
+            </div>
+            <div class="p-6">
+              <h3 class="text-lg font-semibold tracking-tight group-hover:text-orange-600">Northline Logistics Hub</h3>
+              <p class="mt-2 text-sm text-slate-600">High‑bay distribution center with solar array.</p>
+              <div class="mt-4 flex items-center justify-between text-sm">
+                <div class="flex items-center gap-2 text-slate-600">
+                  <i data-lucide="map-pin" class="w-4 h-4 text-orange-600"></i>
+                  Phoenix, AZ
+                </div>
+                <a href="#contact" class="inline-flex items-center gap-1 text-orange-600 hover:text-orange-700">
+                  Details <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Promo / Video CTA -->
+    <section class="py-20 bg-slate-50">
+      <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-8 items-center">
+        <div class="rounded-2xl bg-gradient-to-br from-orange-500 to-orange-600 text-white p-8 sm:p-10">
+          <h3 class="text-2xl sm:text-3xl font-semibold tracking-tight">High Quality Construction &amp; Innovative Design</h3>
+          <p class="mt-3 text-white/90">Safety‑driven workflows, transparent reporting, and expert field crews—ready to build your next project.</p>
+          <div class="mt-6 grid sm:grid-cols-3 gap-4">
+            <div class="flex items-center gap-2">
+              <i data-lucide="badge-check" class="w-5 h-5"></i>
+              <span class="text-sm">Certified Crew</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <i data-lucide="clipboard-check" class="w-5 h-5"></i>
+              <span class="text-sm">Quality Process</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <i data-lucide="leaf" class="w-5 h-5"></i>
+              <span class="text-sm">Sustainable</span>
+            </div>
+          </div>
+          <div class="mt-6 flex items-center gap-3">
+            <a href="#contact" class="inline-flex items-center gap-2 px-5 py-3 rounded-md bg-white text-slate-900 hover:bg-white/90">
+              <i data-lucide="file-output" class="w-5 h-5"></i>
+              Request Proposal
+            </a>
+            <a href="#projects" class="inline-flex items-center gap-2 px-5 py-3 rounded-md bg-white/10 border border-white/20 text-white hover:bg-white/20">
+              <i data-lucide="image-play" class="w-5 h-5"></i>
+              View Work
+            </a>
+          </div>
+        </div>
+        <div class="relative rounded-2xl overflow-hidden ring-1 ring-slate-200">
+          <img src="https://images.unsplash.com/photo-1579226905180-636b76d96082?q=80&amp;w=1600&amp;auto=format&amp;fit=crop" alt="Concrete pour on site" class="w-full h-[320px] sm:h-[380px] object-cover">
+          <button class="absolute bottom-4 left-4 inline-flex items-center gap-2 px-4 py-2 rounded-md bg-white/90 backdrop-blur hover:bg-white text-slate-900 border border-white">
+            <i data-lucide="play" class="w-5 h-5 text-orange-600"></i>
+            Watch Overview
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team -->
+    <section id="team" class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="flex items-end justify-between mb-10">
+          <div>
+            <p class="text-xs uppercase tracking-wide text-orange-600 font-medium">Our Team</p>
+            <h2 class="mt-2 text-3xl sm:text-4xl font-semibold tracking-tight">The Professionals Behind Our Success</h2>
+            <p class="mt-3 text-slate-600 max-w-2xl">A diverse leadership group and field experts dedicated to excellence and safety.</p>
+          </div>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Member 1 -->
+          <div class="rounded-xl border border-slate-200 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&amp;w=1200&amp;auto=format&amp;fit=crop" alt="Team member" class="w-full h-52 object-cover">
+            <div class="p-5">
+              <div class="font-semibold tracking-tight">Project Director</div>
+              <div class="text-sm text-slate-600">Commercial &amp; Mixed‑Use</div>
+              <div class="mt-3 flex items-center gap-3 text-slate-500">
+                <i data-lucide="badge-check" class="w-4 h-4 text-orange-600"></i>
+                PMP, LEED AP
+              </div>
+            </div>
+          </div>
+          <!-- Member 2 -->
+          <div class="rounded-xl border border-slate-200 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1547425260-76bcadfb4f2c?q=80&amp;w=1200&amp;auto=format&amp;fit=crop" alt="Team member" class="w-full h-52 object-cover">
+            <div class="p-5">
+              <div class="font-semibold tracking-tight">Senior Architect</div>
+              <div class="text-sm text-slate-600">Integrated Design</div>
+              <div class="mt-3 flex items-center gap-3 text-slate-500">
+                <i data-lucide="drafting-compass" class="w-4 h-4 text-orange-600"></i>
+                AIA, NCARB
+              </div>
+            </div>
+          </div>
+          <!-- Member 3 -->
+          <div class="rounded-xl border border-slate-200 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1527980965255-d3b416303d12?q=80&amp;w=1200&amp;auto=format&amp;fit=crop" alt="Team member" class="w-full h-52 object-cover">
+            <div class="p-5">
+              <div class="font-semibold tracking-tight">Safety Manager</div>
+              <div class="text-sm text-slate-600">Site Operations</div>
+              <div class="mt-3 flex items-center gap-3 text-slate-500">
+                <i data-lucide="shield" class="w-4 h-4 text-orange-600"></i>
+                OSHA 510 Certified
+              </div>
+            </div>
+          </div>
+          <!-- Member 4 -->
+          <div class="rounded-xl border border-slate-200 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1546527868-ccb7ee7dfa6a?q=80&amp;w=1200&amp;auto=format&amp;fit=crop" alt="Team member" class="w-full h-52 object-cover">
+            <div class="p-5">
+              <div class="font-semibold tracking-tight">MEP Engineer</div>
+              <div class="text-sm text-slate-600">Systems &amp; Commissioning</div>
+              <div class="mt-3 flex items-center gap-3 text-slate-500">
+                <i data-lucide="cog" class="w-4 h-4 text-orange-600"></i>
+                PE, CxA
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-20 bg-slate-50">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center max-w-3xl mx-auto">
+          <p class="text-xs uppercase tracking-wide text-orange-600 font-medium">Testimonials</p>
+          <h2 class="mt-2 text-3xl sm:text-4xl font-semibold tracking-tight">What Our Clients Say</h2>
+        </div>
+        <div class="mt-10 grid md:grid-cols-2 gap-6">
+          <div class="rounded-xl bg-white border border-slate-200 p-6">
+            <div class="flex items-center gap-4">
+              <img src="https://images.unsplash.com/photo-1502685104226-ee32379fefbe?q=80&amp;w=300&amp;auto=format&amp;fit=crop" alt="Client portrait" class="w-12 h-12 rounded-full object-cover">
+              <div>
+                <div class="font-semibold tracking-tight">Facilities Director</div>
+                <div class="text-xs text-slate-500">Healthcare</div>
+              </div>
+              <div class="ml-auto flex text-orange-500">
+                <i data-lucide="star" class="w-4 h-4"></i>
+                <i data-lucide="star" class="w-4 h-4"></i>
+                <i data-lucide="star" class="w-4 h-4"></i>
+                <i data-lucide="star" class="w-4 h-4"></i>
+                <i data-lucide="star" class="w-4 h-4"></i>
+              </div>
+            </div>
+            <p class="mt-4 text-slate-700 text-sm">Konta delivered ahead of schedule with zero safety incidents. Their communication and quality were outstanding.</p>
+          </div>
+          <div class="rounded-xl bg-white border border-slate-200 p-6">
+            <div class="flex items-center gap-4">
+              <img src="https://images.unsplash.com/photo-1527980965255-d3b416303d12?q=80&amp;w=300&amp;auto=format&amp;fit=crop" alt="Client portrait" class="w-12 h-12 rounded-full object-cover">
+              <div>
+                <div class="font-semibold tracking-tight">Real Estate Developer</div>
+                <div class="text-xs text-slate-500">Commercial</div>
+              </div>
+              <div class="ml-auto flex text-orange-500">
+                <i data-lucide="star" class="w-4 h-4"></i>
+                <i data-lucide="star" class="w-4 h-4"></i>
+                <i data-lucide="star" class="w-4 h-4"></i>
+                <i data-lucide="star" class="w-4 h-4"></i>
+                <i data-lucide="star" class="w-4 h-4"></i>
+              </div>
+            </div>
+            <p class="mt-4 text-slate-700 text-sm">The design‑build approach saved months. Transparent costs and superb craftsmanship.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-12">
+        <div>
+          <p class="text-xs uppercase tracking-wide text-orange-600 font-medium">Contact</p>
+          <h2 class="mt-2 text-3xl sm:text-4xl font-semibold tracking-tight">Let’s Build Something Great</h2>
+          <p class="mt-3 text-slate-600">Tell us about your project and we’ll get back within one business day.</p>
+          <div class="mt-6 grid sm:grid-cols-2 gap-4">
+            <div class="flex items-start gap-3">
+              <div class="w-10 h-10 rounded-md bg-orange-500/10 flex items-center justify-center">
+                <i data-lucide="phone" class="w-5 h-5 text-orange-600"></i>
+              </div>
+              <div>
+                <div class="font-semibold tracking-tight">Call</div>
+                <a href="tel:+18005551234" class="text-sm text-slate-600 hover:text-slate-900">+1 (800) 555‑1234</a>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <div class="w-10 h-10 rounded-md bg-orange-500/10 flex items-center justify-center">
+                <i data-lucide="mail" class="w-5 h-5 text-orange-600"></i>
+              </div>
+              <div>
+                <div class="font-semibold tracking-tight">Email</div>
+                <a href="mailto:hello@kontaconstruct.com" class="text-sm text-slate-600 hover:text-slate-900">hello@kontaconstruct.com</a>
+              </div>
+            </div>
+          </div>
+          <div class="mt-6 rounded-xl overflow-hidden border border-slate-200">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&amp;w=1600&amp;auto=format&amp;fit=crop" alt="City skyline" class="w-full h-48 object-cover">
+          </div>
+        </div>
+
+        <div class="rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm">
+          <form class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="text-sm text-slate-700">First name</label>
+              <input type="text" placeholder="Jane" class="mt-1 w-full rounded-md border border-slate-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-orange-500">
+            </div>
+            <div>
+              <label class="text-sm text-slate-700">Last name</label>
+              <input type="text" placeholder="Doe" class="mt-1 w-full rounded-md border border-slate-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-orange-500">
+            </div>
+            <div class="sm:col-span-2">
+              <label class="text-sm text-slate-700">Email</label>
+              <input type="email" placeholder="you@company.com" class="mt-1 w-full rounded-md border border-slate-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-orange-500">
+            </div>
+            <div class="sm:col-span-2">
+              <label class="text-sm text-slate-700">Project details</label>
+              <textarea rows="5" placeholder="Tell us about the scope, timeline, and budget…" class="mt-1 w-full rounded-md border border-slate-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-orange-500"></textarea>
+            </div>
+            <div class="sm:col-span-2 flex items-center justify-between">
+              <div class="text-xs text-slate-500">By submitting, you agree to our terms and privacy policy.</div>
+              <button type="submit" class="inline-flex items-center gap-2 px-5 py-3 rounded-md bg-orange-500 text-white hover:bg-orange-600">
+                <i data-lucide="send" class="w-5 h-5"></i>
+                Send Message
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-200">
+      <div class="max-w-7xl mx-auto px-6 py-14 grid md:grid-cols-4 gap-10">
+        <div>
+          <div class="flex items-center gap-3">
+            <div class="w-9 h-9 rounded-md bg-orange-500 flex items-center justify-center">
+              <i data-lucide="hard-hat" class="w-5 h-5 text-white"></i>
+            </div>
+            <div class="text-base font-semibold tracking-tight text-white">Konta Construct</div>
+          </div>
+          <p class="mt-4 text-sm text-slate-400">We build spaces that empower people and businesses to thrive.</p>
+          <div class="mt-4 flex items-center gap-3">
+            <a href="#" class="w-9 h-9 rounded-md bg-white/5 hover:bg-white/10 flex items-center justify-center">
+              <i data-lucide="facebook" class="w-4 h-4"></i>
+            </a>
+            <a href="#" class="w-9 h-9 rounded-md bg-white/5 hover:bg-white/10 flex items-center justify-center">
+              <i data-lucide="twitter" class="w-4 h-4"></i>
+            </a>
+            <a href="#" class="w-9 h-9 rounded-md bg-white/5 hover:bg-white/10 flex items-center justify-center">
+              <i data-lucide="linkedin" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+        <div>
+          <div class="text-sm font-semibold tracking-tight text-white">Company</div>
+          <ul class="mt-4 space-y-2 text-sm text-slate-400">
+            <li><a href="#about" class="hover:text-white">About</a></li>
+            <li><a href="#team" class="hover:text-white">Team</a></li>
+            <li><a href="#projects" class="hover:text-white">Projects</a></li>
+            <li><a href="#contact" class="hover:text-white">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="text-sm font-semibold tracking-tight text-white">Services</div>
+          <ul class="mt-4 space-y-2 text-sm text-slate-400">
+            <li>General Construction</li>
+            <li>Architecture &amp; Building</li>
+            <li>MEP &amp; Smart Systems</li>
+            <li>Industrial &amp; Civil</li>
+          </ul>
+        </div>
+        <div>
+          <div class="text-sm font-semibold tracking-tight text-white">Newsletter</div>
+          <p class="mt-4 text-sm text-slate-400">Updates on projects, insights, and best practices.</p>
+          <div class="mt-3 flex">
+            <input type="email" placeholder="Your email" class="w-full rounded-l-md border border-slate-700 bg-slate-800 text-slate-200 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-orange-500">
+            <button class="rounded-r-md px-4 bg-orange-500 text-white hover:bg-orange-600">
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-6 py-6 text-xs text-slate-400 flex flex-col sm:flex-row items-center justify-between">
+          <div>© <span id="year"></span> Konta Construct. All rights reserved.</div>
+          <div class="mt-2 sm:mt-0 flex items-center gap-4">
+            <a href="#" class="hover:text-white">Privacy</a>
+            <a href="#" class="hover:text-white">Terms</a>
+            <a href="#" class="hover:text-white">Sustainability</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Mobile menu toggle
+      const menuBtn = document.getElementById('menuBtn');
+      const mobileMenu = document.getElementById('mobileMenu');
+      if (menuBtn && mobileMenu) {
+        menuBtn.addEventListener('click', () => {
+          mobileMenu.classList.toggle('hidden');
+          const icon = menuBtn.querySelector('svg');
+          if (icon) {
+            const isOpen = !mobileMenu.classList.contains('hidden');
+            icon.setAttribute('data-lucide', isOpen ? 'x' : 'menu');
+            lucide.createIcons();
+          }
+        });
+      }
+
+      // Current year
+      document.getElementById('year').textContent = new Date().getFullYear();
+
+      // Initialize lucide icons
+      lucide.createIcons();
+    </script>
+  
+</body></html>
